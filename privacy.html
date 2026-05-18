@@ -1,0 +1,513 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Privacy Policy — CV Maker</title>
+<style>
+  :root {
+    --ink: #1a1f2e;
+    --ink2: #2a2f3e;
+    --muted: #5a6270;
+    --line: #e4e7ec;
+    --accent: #2257d6;
+    --bg: #ffffff;
+    --soft: #f6f8fc;
+  }
+  * { box-sizing: border-box; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+      "Helvetica Neue", Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    color: var(--ink);
+    line-height: 1.6;
+    background: var(--bg);
+    -webkit-font-smoothing: antialiased;
+  }
+  header {
+    background: linear-gradient(135deg, #2257d6 0%, #1e3a8a 100%);
+    color: white;
+    padding: 48px 24px 36px;
+  }
+  header .container {
+    max-width: 760px;
+    margin: 0 auto;
+  }
+  header h1 {
+    margin: 0 0 8px 0;
+    font-size: 32px;
+    font-weight: 800;
+    letter-spacing: -0.5px;
+  }
+  header p {
+    margin: 0;
+    opacity: 0.9;
+    font-size: 15px;
+  }
+  .lang-switch {
+    display: inline-flex;
+    gap: 4px;
+    background: rgba(255, 255, 255, 0.18);
+    padding: 4px;
+    border-radius: 100px;
+    margin-bottom: 18px;
+  }
+  .lang-switch button {
+    background: transparent;
+    color: white;
+    border: 0;
+    padding: 6px 14px;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 0.5px;
+    border-radius: 100px;
+    cursor: pointer;
+    transition: all 0.15s;
+  }
+  .lang-switch button.active {
+    background: white;
+    color: var(--accent);
+  }
+  main {
+    max-width: 760px;
+    margin: 0 auto;
+    padding: 36px 24px 80px;
+  }
+  h2 {
+    font-size: 20px;
+    font-weight: 800;
+    color: var(--ink);
+    margin: 32px 0 12px 0;
+    letter-spacing: -0.3px;
+  }
+  h3 {
+    font-size: 16px;
+    font-weight: 700;
+    color: var(--ink2);
+    margin: 20px 0 8px 0;
+  }
+  p, li {
+    color: var(--ink2);
+    font-size: 15px;
+  }
+  ul {
+    padding-left: 20px;
+  }
+  li {
+    margin-bottom: 6px;
+  }
+  strong {
+    color: var(--ink);
+    font-weight: 700;
+  }
+  .meta {
+    background: var(--soft);
+    border-left: 3px solid var(--accent);
+    padding: 14px 18px;
+    border-radius: 0 8px 8px 0;
+    margin: 24px 0;
+    font-size: 14px;
+    color: var(--muted);
+  }
+  .contact {
+    background: var(--soft);
+    padding: 24px;
+    border-radius: 12px;
+    margin-top: 36px;
+  }
+  .contact a {
+    color: var(--accent);
+    text-decoration: none;
+    font-weight: 600;
+  }
+  .contact a:hover {
+    text-decoration: underline;
+  }
+  footer {
+    text-align: center;
+    color: var(--muted);
+    font-size: 13px;
+    padding: 24px;
+    border-top: 1px solid var(--line);
+  }
+  .lang-section { display: none; }
+  .lang-section.active { display: block; }
+  table {
+    border-collapse: collapse;
+    width: 100%;
+    margin: 12px 0;
+    font-size: 14px;
+  }
+  th, td {
+    text-align: left;
+    padding: 10px 12px;
+    border-bottom: 1px solid var(--line);
+  }
+  th {
+    background: var(--soft);
+    font-weight: 700;
+    color: var(--ink);
+  }
+</style>
+</head>
+<body>
+<header>
+  <div class="container">
+    <div class="lang-switch">
+      <button class="active" onclick="switchLang('id')">Bahasa Indonesia</button>
+      <button onclick="switchLang('en')">English</button>
+    </div>
+    <h1>Kebijakan Privasi · Privacy Policy</h1>
+    <p>CV Maker · Last updated: 16 May 2026</p>
+  </div>
+</header>
+
+<main>
+
+<!-- ─────────── BAHASA INDONESIA ─────────── -->
+<section id="lang-id" class="lang-section active">
+
+<div class="meta">
+  <strong>Ringkasan singkat:</strong> CV Maker menyimpan semua data CV Anda di
+  perangkat Anda sendiri. Kami tidak punya akun, tidak punya server, dan tidak
+  pernah mengirimkan isi CV Anda ke pihak manapun. Kami mengumpulkan data
+  analitik anonim (lewat Firebase) dan menampilkan iklan (lewat Google AdMob)
+  untuk menjaga aplikasi tetap gratis.
+</div>
+
+<h2>1. Tentang Aplikasi Ini</h2>
+<p>
+  <strong>CV Maker</strong> ("kami", "aplikasi") adalah pembuat CV yang
+  bekerja offline. Aplikasi ini dirancang khusus untuk pelamar kerja di
+  Indonesia — termasuk BUMN, CPNS, perbankan, dan perusahaan korporat — dengan
+  tetap mendukung format ATS internasional.
+</p>
+
+<h2>2. Data yang Kami Kumpulkan</h2>
+
+<h3>2.1 Data yang Anda berikan langsung</h3>
+<p>
+  Saat Anda membuat CV, Anda memasukkan informasi seperti nama, kontak,
+  pengalaman kerja, pendidikan, keahlian, dll. <strong>Semua data ini disimpan
+  hanya di perangkat Anda</strong> menggunakan local storage (Hive). Kami
+  tidak mengirimkannya ke server kami atau pihak ketiga manapun.
+</p>
+
+<h3>2.2 Foto dan Gambar</h3>
+<p>
+  Jika Anda menggunakan fitur "Scan CV", aplikasi akan meminta izin akses
+  kamera atau galeri foto. Gambar yang Anda pilih diproses
+  <strong>secara lokal di perangkat Anda</strong> menggunakan Google ML Kit
+  (OCR) untuk mengekstrak teks. Gambar tidak diunggah ke server kami.
+</p>
+
+<h3>2.3 Data Analitik (Firebase Analytics)</h3>
+<p>
+  Kami mengumpulkan data penggunaan anonim untuk memahami bagaimana aplikasi
+  digunakan dan meningkatkannya:
+</p>
+<ul>
+  <li>Pembukaan aplikasi (app_open)</li>
+  <li>Template yang dipilih (template_selected)</li>
+  <li>CV yang berhasil dibuat (cv_generated) — hanya event-nya, bukan isi CV</li>
+  <li>Hasil quiz Smart Match (smart_match_completed)</li>
+  <li>Perubahan bahasa aplikasi (locale_changed)</li>
+  <li>Iklan yang ditonton (rewarded_ad_watched)</li>
+  <li>Model perangkat, versi Android, negara (geo-region level)</li>
+</ul>
+<p>
+  Data ini <strong>tidak dapat diidentifikasi secara personal</strong> dan
+  digabungkan dengan data pengguna lain.
+</p>
+
+<h3>2.4 Laporan Crash (Firebase Crashlytics)</h3>
+<p>
+  Jika aplikasi mengalami crash, kami menerima laporan teknis otomatis
+  (stack trace, model perangkat, OS) untuk memperbaiki bug. Laporan ini
+  <strong>tidak berisi data pribadi Anda</strong> seperti nama atau isi CV.
+</p>
+
+<h3>2.5 Iklan (Google AdMob)</h3>
+<p>
+  Aplikasi menampilkan iklan rewarded dari Google AdMob (4 iklan per CV yang
+  di-generate) untuk menjaga aplikasi tetap gratis. Google AdMob dapat
+  mengumpulkan:
+</p>
+<ul>
+  <li>Advertising ID perangkat (dapat di-reset / dimatikan di pengaturan Android)</li>
+  <li>Alamat IP (untuk targeting region)</li>
+  <li>Aktivitas interaksi dengan iklan (klik, view duration)</li>
+</ul>
+<p>
+  Pelajari lebih lanjut tentang kebijakan privasi Google AdMob:
+  <a href="https://policies.google.com/technologies/ads" target="_blank">https://policies.google.com/technologies/ads</a>
+</p>
+
+<h2>3. Apa yang TIDAK Kami Lakukan</h2>
+<ul>
+  <li>❌ Kami <strong>tidak</strong> membuat akun atau login untuk Anda</li>
+  <li>❌ Kami <strong>tidak</strong> mengirim isi CV Anda ke server kami atau pihak ketiga</li>
+  <li>❌ Kami <strong>tidak</strong> menjual data Anda</li>
+  <li>❌ Kami <strong>tidak</strong> melacak lokasi presisi Anda</li>
+  <li>❌ Kami <strong>tidak</strong> mengakses kontak, SMS, atau panggilan telepon</li>
+  <li>❌ Kami <strong>tidak</strong> mengirim notifikasi push spam</li>
+</ul>
+
+<h2>4. Layanan Pihak Ketiga</h2>
+<table>
+  <tr>
+    <th>Layanan</th>
+    <th>Tujuan</th>
+    <th>Kebijakan Privasi</th>
+  </tr>
+  <tr>
+    <td>Google AdMob</td>
+    <td>Menampilkan iklan</td>
+    <td><a href="https://policies.google.com/technologies/ads" target="_blank">Link</a></td>
+  </tr>
+  <tr>
+    <td>Firebase Analytics</td>
+    <td>Statistik penggunaan</td>
+    <td><a href="https://firebase.google.com/support/privacy" target="_blank">Link</a></td>
+  </tr>
+  <tr>
+    <td>Firebase Crashlytics</td>
+    <td>Laporan crash</td>
+    <td><a href="https://firebase.google.com/support/privacy" target="_blank">Link</a></td>
+  </tr>
+  <tr>
+    <td>Google ML Kit</td>
+    <td>OCR offline (scan CV)</td>
+    <td><a href="https://developers.google.com/ml-kit/terms" target="_blank">Link</a></td>
+  </tr>
+  <tr>
+    <td>Google Fonts</td>
+    <td>Font untuk CV PDF</td>
+    <td><a href="https://policies.google.com/privacy" target="_blank">Link</a></td>
+  </tr>
+</table>
+
+<h2>5. Izin yang Diminta Aplikasi</h2>
+<ul>
+  <li><strong>Internet</strong> — untuk download font Google + iklan</li>
+  <li><strong>Kamera</strong> — opsional, hanya jika Anda pakai fitur Scan CV via foto</li>
+  <li><strong>Galeri / Foto</strong> — opsional, hanya jika Anda pakai fitur Scan CV via galeri</li>
+</ul>
+
+<h2>6. Hak Anda</h2>
+<p>
+  Karena semua data CV Anda disimpan lokal di perangkat:
+</p>
+<ul>
+  <li><strong>Hapus data:</strong> uninstall aplikasi atau clear app data di Settings Android</li>
+  <li><strong>Stop analytics:</strong> non-aktifkan "Personalized ads" di setting Android Anda</li>
+  <li><strong>Reset advertising ID:</strong> Settings → Privacy → Ads → Reset advertising ID</li>
+</ul>
+<p>
+  Untuk permintaan penghapusan data analytics dari Firebase, hubungi kami via
+  email di bawah.
+</p>
+
+<h2>7. Anak-anak</h2>
+<p>
+  Aplikasi ini ditujukan untuk pengguna usia <strong>18 tahun ke atas</strong>
+  (pelamar kerja). Kami tidak secara sengaja mengumpulkan data dari anak-anak
+  di bawah 13 tahun.
+</p>
+
+<h2>8. Perubahan Kebijakan</h2>
+<p>
+  Kami dapat memperbarui kebijakan privasi ini sewaktu-waktu. Tanggal "Last
+  updated" di atas akan diperbarui setiap ada perubahan. Perubahan signifikan
+  akan diinformasikan via update aplikasi.
+</p>
+
+<div class="contact">
+  <h3 style="margin-top:0">Hubungi Kami</h3>
+  <p>Jika ada pertanyaan tentang kebijakan privasi ini:</p>
+  <p>
+    <strong>Email:</strong>
+    <a href="mailto:williamzefanya115@gmail.com">williamzefanya115@gmail.com</a>
+  </p>
+</div>
+
+</section>
+
+<!-- ─────────── ENGLISH ─────────── -->
+<section id="lang-en" class="lang-section">
+
+<div class="meta">
+  <strong>TL;DR:</strong> CV Maker stores all your CV data on your own device.
+  We have no accounts, no servers, and never send your CV contents anywhere.
+  We collect anonymous analytics (via Firebase) and serve ads (via Google
+  AdMob) to keep the app free.
+</div>
+
+<h2>1. About this app</h2>
+<p>
+  <strong>CV Maker</strong> ("we", "us", "the app") is an offline-first
+  resume builder. It's tuned for job seekers in Indonesia — including BUMN,
+  CPNS, banks, and corporates — while supporting international ATS formats.
+</p>
+
+<h2>2. Data we collect</h2>
+
+<h3>2.1 Data you enter directly</h3>
+<p>
+  When you build a CV, you enter information like name, contact, work
+  experience, education, skills, etc. <strong>All this data is stored only
+  on your device</strong> via local storage (Hive). We don't send it to our
+  servers or any third party.
+</p>
+
+<h3>2.2 Photos and images</h3>
+<p>
+  When you use "Scan CV", the app requests camera or photo gallery access.
+  The image is processed <strong>locally on your device</strong> using Google
+  ML Kit (OCR) to extract text. Images are never uploaded.
+</p>
+
+<h3>2.3 Analytics data (Firebase Analytics)</h3>
+<p>
+  We collect anonymous usage data to understand how the app is used and
+  improve it:
+</p>
+<ul>
+  <li>App opens</li>
+  <li>Templates selected</li>
+  <li>CVs generated (event only, not CV contents)</li>
+  <li>Smart Match quiz results</li>
+  <li>Locale changes</li>
+  <li>Rewarded ads watched</li>
+  <li>Device model, Android version, country (region level)</li>
+</ul>
+<p>This data <strong>cannot identify you personally</strong>.</p>
+
+<h3>2.4 Crash reports (Firebase Crashlytics)</h3>
+<p>
+  If the app crashes, we receive an automated technical report (stack trace,
+  device model, OS) to fix bugs. These reports <strong>do not contain your
+  personal data</strong> like name or CV contents.
+</p>
+
+<h3>2.5 Ads (Google AdMob)</h3>
+<p>
+  The app shows rewarded ads from Google AdMob (4 ads per generated CV) to
+  keep the app free. Google AdMob may collect:
+</p>
+<ul>
+  <li>Device advertising ID (resettable / disable-able in Android settings)</li>
+  <li>IP address (for region targeting)</li>
+  <li>Ad interaction activity (clicks, view duration)</li>
+</ul>
+<p>
+  Learn more about Google AdMob privacy:
+  <a href="https://policies.google.com/technologies/ads" target="_blank">https://policies.google.com/technologies/ads</a>
+</p>
+
+<h2>3. What we DO NOT do</h2>
+<ul>
+  <li>❌ We <strong>do not</strong> create accounts or require login</li>
+  <li>❌ We <strong>do not</strong> send your CV contents to our servers or third parties</li>
+  <li>❌ We <strong>do not</strong> sell your data</li>
+  <li>❌ We <strong>do not</strong> track your precise location</li>
+  <li>❌ We <strong>do not</strong> access contacts, SMS, or call logs</li>
+  <li>❌ We <strong>do not</strong> send spam push notifications</li>
+</ul>
+
+<h2>4. Third-party services</h2>
+<table>
+  <tr>
+    <th>Service</th>
+    <th>Purpose</th>
+    <th>Privacy policy</th>
+  </tr>
+  <tr>
+    <td>Google AdMob</td>
+    <td>Serves ads</td>
+    <td><a href="https://policies.google.com/technologies/ads" target="_blank">Link</a></td>
+  </tr>
+  <tr>
+    <td>Firebase Analytics</td>
+    <td>Usage statistics</td>
+    <td><a href="https://firebase.google.com/support/privacy" target="_blank">Link</a></td>
+  </tr>
+  <tr>
+    <td>Firebase Crashlytics</td>
+    <td>Crash reports</td>
+    <td><a href="https://firebase.google.com/support/privacy" target="_blank">Link</a></td>
+  </tr>
+  <tr>
+    <td>Google ML Kit</td>
+    <td>Offline OCR (CV scan)</td>
+    <td><a href="https://developers.google.com/ml-kit/terms" target="_blank">Link</a></td>
+  </tr>
+  <tr>
+    <td>Google Fonts</td>
+    <td>PDF font rendering</td>
+    <td><a href="https://policies.google.com/privacy" target="_blank">Link</a></td>
+  </tr>
+</table>
+
+<h2>5. Permissions requested</h2>
+<ul>
+  <li><strong>Internet</strong> — for downloading Google Fonts + serving ads</li>
+  <li><strong>Camera</strong> — optional, only if you use Scan CV via camera</li>
+  <li><strong>Photos / Gallery</strong> — optional, only if you use Scan CV from gallery</li>
+</ul>
+
+<h2>6. Your rights</h2>
+<p>Because all your CV data is stored locally on your device:</p>
+<ul>
+  <li><strong>Delete data:</strong> uninstall the app or clear app data in Android Settings</li>
+  <li><strong>Stop analytics:</strong> disable "Personalized ads" in your Android settings</li>
+  <li><strong>Reset advertising ID:</strong> Settings → Privacy → Ads → Reset advertising ID</li>
+</ul>
+<p>
+  For analytics data deletion requests from Firebase, contact us via the
+  email below.
+</p>
+
+<h2>7. Children</h2>
+<p>
+  This app is intended for users <strong>18 years and older</strong> (job
+  seekers). We do not knowingly collect data from children under 13.
+</p>
+
+<h2>8. Policy changes</h2>
+<p>
+  We may update this privacy policy from time to time. The "Last updated"
+  date at the top will be refreshed on each change. Significant changes will
+  be communicated via app updates.
+</p>
+
+<div class="contact">
+  <h3 style="margin-top:0">Contact us</h3>
+  <p>If you have questions about this privacy policy:</p>
+  <p>
+    <strong>Email:</strong>
+    <a href="mailto:williamzefanya115@gmail.com">williamzefanya115@gmail.com</a>
+  </p>
+</div>
+
+</section>
+
+</main>
+
+<footer>
+  &copy; 2026 CV Maker · Built by William Zefanya
+</footer>
+
+<script>
+  function switchLang(lang) {
+    document.querySelectorAll('.lang-section').forEach(s => s.classList.remove('active'));
+    document.getElementById('lang-' + lang).classList.add('active');
+    document.querySelectorAll('.lang-switch button').forEach(b => b.classList.remove('active'));
+    event.target.classList.add('active');
+    document.documentElement.lang = lang;
+  }
+</script>
+
+</body>
+</html>
